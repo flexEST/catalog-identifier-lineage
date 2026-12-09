@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-06-15",
+  "products": [
+    {"id":"KETTLE-2019","introduced":"2019-04-01","retired":"2023-01-01"},
+    {"id":"KETTLE-2023","introduced":"2023-01-01","retired":"2026-06-01"},
+    {"id":"KETTLE-2026","introduced":"2026-06-01"},
+    {"id":"TRAY-BLUE","introduced":"2021-01-01","retired":"2026-06-01"},
+    {"id":"CUP-FALL","introduced":"2026-09-01"}
+  ],
+  "routes": [
+    {"id":"legacy-old","from":"KTL","to":"KETTLE-2019","start":"2019-04-01","end":"2026-06-01"},
+    {"id":"legacy-now","from":"KTL","to":"KETTLE-2023","start":"2026-06-01"},
+    {"id":"kettle-mid","from":"KETTLE-2019","to":"KETTLE-2023","start":"2023-01-01"},
+    {"id":"kettle-new","from":"KETTLE-2023","to":"KETTLE-2026","start":"2026-06-01"},
+    {"id":"offer-a","from":"VENDOR-KTL","to":"KETTLE-2023","start":"2026-01-01","end":"2026-07-01"},
+    {"id":"offer-b","from":"VENDOR-KTL","to":"KETTLE-2026","start":"2026-06-01"},
+    {"id":"loop-a","from":"LOOP-A","to":"LOOP-B","start":"2020-01-01"},
+    {"id":"loop-b","from":"LOOP-B","to":"LOOP-A","start":"2020-01-01"}
+  ],
+  "queries": ["VENDOR-KTL","KTL","TRAY-BLUE","LOOP-A","CUP-FALL","KETTLE-2019"]
+}
